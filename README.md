@@ -1,10 +1,12 @@
 # Mini Phone Book App
 
-This project is a mini web application built with React, Vite, and Bootstrap. It allows users to search and create phone entries.
+Mini fullstack web app with ssr comparations with also vanilla React.
 
-## Live preview
+## Lives
 
-[text](https://miniphonebookapp.onrender.com/)
+- [simple SSR server](https://miniphonebookapp.onrender.com/ "simple ssr")
+- [static SSR page](https://erickfcs.github.io/MiniPhoneBookApp/ssr/ "built ssr")
+- [static React page](https://erickfcs.github.io/MiniPhoneBookApp/Client/ "vanilla react page")
 
 ## Technologies Used
 
