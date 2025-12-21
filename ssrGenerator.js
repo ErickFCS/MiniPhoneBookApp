@@ -7,9 +7,9 @@ const rendered = render("/") || undefined;
 const html = template
     .replace("<!--app-body-->", rendered.html)
     .replace("<!--app-head-->", rendered.head);
-await access("./dist/ssg").catch(async () => {
-    await mkdir("./dist/ssg");
+await access("./dist/ssr").catch(async () => {
+    await mkdir("./dist/ssr");
 });
-await cp("./dist/Client/assets", "./dist/ssg/assets", { recursive: true });
-await writeFile("./dist/ssg/index.html", html, "utf-8");
+await cp("./dist/Client/assets", "./dist/ssr/assets", { recursive: true });
+await writeFile("./dist/ssr/index.html", html, "utf-8");
 console.log("SSR Generation is done");
