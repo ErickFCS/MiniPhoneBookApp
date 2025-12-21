@@ -1,17 +1,17 @@
-import Button from 'react-bootstrap/Button'
-import Card from 'react-bootstrap/Card'
-import Form from 'react-bootstrap/Form'
-import InputGroup from 'react-bootstrap/InputGroup'
-import Stack from 'react-bootstrap/Stack'
+import Button from "react-bootstrap/Button";
+import Card from "react-bootstrap/Card";
+import Form from "react-bootstrap/Form";
+import InputGroup from "react-bootstrap/InputGroup";
+import Stack from "react-bootstrap/Stack";
 
 
-const PersonForm = ({ handleAdd, handleNameInput, handleNumberInput, },) => (
-    <Card style={{ width: '90%', maxWidth: 400, }}>
+const PersonForm = ({ handleAdd, handleNameInput, handleNumberInput }) => (
+    <Card style={{ width: "90%", maxWidth: 400 }}>
         <Card.Body>
             <Form onSubmit={handleAdd}>
                 <Stack gap={2}>
                     <Card.Title>
-                        <h2 style={{ textAlign: 'center', margin: 0, }}>Add</h2>
+                        <h2 style={{ textAlign: "center", margin: 0 }}>Add</h2>
                     </Card.Title>
                     <Form.Group>
                         <Form.Group>
@@ -29,11 +29,11 @@ const PersonForm = ({ handleAdd, handleNameInput, handleNumberInput, },) => (
                             </InputGroup>
                         </Form.Group>
                     </Form.Group>
-                    <Button type='submit'>add</Button>
+                    <Button type="submit">add</Button>
                 </Stack>
             </Form>
         </Card.Body>
     </Card>
-)
+);
 
-export default PersonForm
+export default PersonForm;
