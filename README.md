@@ -1,12 +1,10 @@
 # Mini Phone Book App
 
-Mini fullstack web app with ssr comparations with also vanilla React.
+Mini fullstack web app with static SSR.
 
 ## Lives
 
 - [simple SSR server](https://miniphonebookapp.onrender.com/ "simple ssr")
-- [static SSR page](https://erickfcs.github.io/MiniPhoneBookApp/ssr/ "built ssr")
-- [static React page](https://erickfcs.github.io/MiniPhoneBookApp/Client/ "vanilla react page")
 
 ## Technologies Used
 
