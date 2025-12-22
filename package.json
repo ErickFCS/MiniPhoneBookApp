@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "start": "node ./src/main.js",
     "dev:f": "vite ./FrontEnd",
     "dev:s": "nodemon ./src/main.js",
     "lint:fix": "pnpm lint:f --fix && pnpm lint:s --fix",

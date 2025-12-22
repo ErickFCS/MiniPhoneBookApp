@@ -33,16 +33,3 @@ jobs:
       - name: Deploy to render
         if: ${{ github.event_name == 'push' }}
         run: curl https://api.render.com/deploy/srv-${{secrets.RENDER_SERVICE_ID}}?key=${{secrets.RENDER_API_KEY}}
-
-      - name: Replaces /assets/* links in the index.html to ./assets/* for gh-pages compatibility
-        run: sed -i "s/\/assets/\.\/assets/" index.html
-        working-directory: ./dist/Client
-      - name: Replaces /assets/* links in the index.html to ./assets/* for gh-pages compatibility
-        run: sed -i "s/\/assets/\.\/assets/" index.html
-        working-directory: ./dist/ssr
-      - name: Deploy to github pages
-        if: ${{ github.event_name == 'push' }}
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
