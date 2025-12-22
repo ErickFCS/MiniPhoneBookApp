@@ -1,3 +1,4 @@
+import "bootstrap/dist/css/bootstrap.min.css";
 import { useEffect, useState } from "react";
 import Message from "./components/Message";
 import PersonForm from "./components/PersonForm";
