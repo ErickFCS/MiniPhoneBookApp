@@ -1,5 +1,9 @@
 # Mini Phone Book App
 
+<p align="center">
+  <img src="/overview.png" alt="Awesome Image" width="600">
+</p>
+
 Mini fullstack web app with static SSR.
 
 ## Lives
